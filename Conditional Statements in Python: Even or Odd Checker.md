@@ -25,10 +25,8 @@ else:
 ```
 
 ## Output
-Enter a number: 4
-EVEN
-Enter a number: 7
-ODD
+<img width="643" height="225" alt="Screenshot 2026-12-12 210133" src="https://github.com/user-attachments/assets/f38b1b0d-e199-4815-8ee1-eb4356c7e851" />
+
 
 
 ## Result
